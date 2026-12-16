@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "UniBid.it",
+    "slug": "unibid",
+    "version": "1.0.5",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "infoPlist": {
+        "NSLocalNetworkUsageDescription": "Collegamento al server delle aste sul PC."
+      }
+    }
+  }
+}
