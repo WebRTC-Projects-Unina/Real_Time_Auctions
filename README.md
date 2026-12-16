@@ -1,6 +1,6 @@
 # UniBid.it
 
-UniBid.it è un'applicazione per aste in tempo reale sviluppata per il corso di Web & Real Time. Più utenti possono partecipare alla stessa asta da browser e da smartphone. Quando il server accetta un rilancio, tutti i partecipanti vedono il nuovo prezzo e il nome di chi è in testa senza dover aggiornare la pagina.
+UniBid.it è un'applicazione per aste in tempo reale sviluppata per il corso di Web&RTC. Più utenti possono partecipare alla stessa asta da browser e da smartphone. Quando il server accetta un rilancio, tutti i partecipanti vedono il nuovo prezzo e il nome di chi è in testa senza dover aggiornare la pagina.
 
 ## Come funziona un'asta
 
